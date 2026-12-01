@@ -6,17 +6,6 @@
 
 [My portfolio](https://neelchandwani1.github.io)
 
-</div>
-
-- 🗳️ **Distributed systems** developer
-- 🤖 **Machine learning**
-- ⚡ **Real-time web**
-- 🃏 **Game AI** I like writing bots that try to out-plan you
-- 🧮 **Math** minor 
-- 🦀 **Rust** and **Go** are what I'm currently learning
-
-<br>
-
 ### Here are some things I know:
 
 <div align="center">
