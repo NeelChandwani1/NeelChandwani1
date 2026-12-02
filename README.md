@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Neel 👋
+# Hi, I'm Neel
 
 ### A CS + AI student at Northeastern, in Boston
 
@@ -37,19 +37,6 @@
 
 </div>
 
----
-
-## Things I've made
-
-- **Pulse**, a live leaderboard where friend groups rank what they're into (1,500+ active users)
-- [CultivatED's website](https://cultivat-ed.vercel.app)
-- [stock-predictor](https://github.com/NeelChandwani1/stock-predictor), an LSTM that tries to forecast stock prices
-- [lostNfoUnd](https://github.com/NeelChandwani1/lostNfoUnd), a lost-and-found app for Northeastern
-
-## Other skills
-
-- Probability & stats tutor
-- Professional grader of LLM answers
 
 <br>
 
